@@ -13,7 +13,7 @@ export default function Home() {
   useEffect(() => {
     const fetchCaterers = async () => {
       try {
-        const res = await fetch('http://localhost:5000/api/caterers');
+        const res = await fetch('https://caterersnearme-7cl8.onrender.com/api/caterers');
         const json = await res.json();
         if (json.success) {
           // Filter for featured or just take first 3 for the home page
@@ -64,8 +64,8 @@ export default function Home() {
             <h2 className="text-4xl font-bold text-slate-900 dark:text-white">Featured Caterers</h2>
             <p className="text-slate-500 max-w-lg">Hand-picked premium catering services known for their exceptional taste and service consistency.</p>
           </div>
-          <Link 
-            href="/search" 
+          <Link
+            href="/search"
             className="group flex items-center gap-2 text-primary font-bold hover:gap-3 transition-all underline underline-offset-8"
           >
             Explore All Caterers

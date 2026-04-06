@@ -10,7 +10,7 @@ export default function CatererDetailPage() {
   const params = useParams();
   const id = params.id;
   const router = useRouter();
-  
+
   const [caterer, setCaterer] = useState(null);
   const [loading, setLoading] = useState(true);
   const [bookingForm, setBookingForm] = useState({
@@ -22,7 +22,7 @@ export default function CatererDetailPage() {
   useEffect(() => {
     const fetchCaterer = async () => {
       try {
-        const res = await fetch(`http://localhost:5000/api/caterers/${id}`);
+        const res = await fetch(`https://caterersnearme-7cl8.onrender.com/api/caterers/${id}`);
         const json = await res.json();
         if (json.success) {
           setCaterer(json.data);
@@ -68,13 +68,13 @@ export default function CatererDetailPage() {
           className="absolute inset-0 h-full w-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent" />
-        
+
         <div className="absolute bottom-0 left-0 right-0 max-w-7xl mx-auto px-6 pb-12 flex flex-col gap-6">
           <Link href="/search" className="flex items-center gap-2 text-white/80 hover:text-white transition-colors w-fit mb-4 group">
             <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
             <span className="text-sm font-bold">Back to results</span>
           </Link>
-          
+
           <div className="flex flex-col md:flex-row justify-between items-end gap-8">
             <div className="flex flex-col gap-4">
               <div className="flex flex-wrap gap-2">
@@ -154,7 +154,7 @@ export default function CatererDetailPage() {
         <aside className="relative lg:h-fit lg:sticky lg:top-24">
           <motion.div className="glass p-8 rounded-[2rem] border shadow-2xl">
             <h3 className="text-2xl font-bold mb-8">Request Booking</h3>
-            
+
             <form onSubmit={handleBooking} className="flex flex-col gap-6">
               <input
                 type="date"

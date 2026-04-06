@@ -59,7 +59,7 @@ export default function PostCaterer() {
     setLoading(true);
 
     try {
-      const res = await fetch('http://localhost:5000/api/caterers/post', {
+      const res = await fetch('https://caterersnearme-7cl8.onrender.com/api/caterers/post', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "1",
+    "name": "Gourmet Delights",
+    "location": "New York, NY",
+    "pricePerPlate": 45,
+    "cuisines": [
+      "Indian",
+      "Chinese"
+    ],
+    "rating": 4.8,
+    "image": "https://res.cloudinary.com/mohitsingh8954/image/upload/v1775491981/imagew_nzrzwq.avif",
+    "description": "Exquisite multi-cuisine catering for weddings, corporate events, and private parties. We specialize in blending traditional flavors with modern presentation.",
+    "isFeatured": true
+  },
+  {
+    "id": "2",
+    "name": "The Spice Route",
+    "location": "Chicago, IL",
+    "pricePerPlate": 35,
+    "cuisines": [
+      "Indian",
+      "Mughlai"
+    ],
+    "rating": 4.5,
+    "image": "https://res.cloudinary.com/mohitsingh8954/image/upload/v1775491980/download_1_eabbw8.jpg",
+    "description": "Authentic Indian catering bringing the rich heritage of spices to your table. Specializing in Biryanis and Tandoori delights.",
+    "isFeatured": true
+  },
+  {
+    "id": "3",
+    "name": "Oceanic Catering",
+    "location": "Miami, FL",
+    "pricePerPlate": 55,
+    "cuisines": [
+      "Seafood",
+      "Continental"
+    ],
+    "rating": 4.9,
+    "image": "https://res.cloudinary.com/mohitsingh8954/image/upload/v1775491981/imagew_nzrzwq.avif",
+    "description": "Fresh seafood experiences and continental classics. Perfect for beach weddings and high-end corporate galas.",
+    "isFeatured": false
+  },
+  {
+    "id": "4",
+    "name": "Garden Fresh Events",
+    "location": "Austin, TX",
+    "pricePerPlate": 25,
+    "cuisines": [
+      "Vegan",
+      "Italian"
+    ],
+    "rating": 4.2,
+    "image": "https://res.cloudinary.com/mohitsingh8954/image/upload/v1775491980/download_1_eabbw8.jpg",
+    "description": "Healthy, sustainable, and purely plant-based catering. We bring farm-to-table freshness to every event.",
+    "isFeatured": false
+  },
+  {
+    "id": "5",
+    "name": "Majestic Catering Services",
+    "location": "San Francisco, CA",
+    "pricePerPlate": 65,
+    "cuisines": [
+      "Continental",
+      "French"
+    ],
+    "rating": 4.7,
+    "image": "https://res.cloudinary.com/mohitsingh8954/image/upload/v1775491981/imagew_nzrzwq.avif",
+    "description": "Premium catering service focused on luxury events. Our chefs are trained in classical French techniques.",
+    "isFeatured": true
+  },
+  {
+    "id": "6",
+    "name": "Urban Eats",
+    "location": "Seattle, WA",
+    "pricePerPlate": 30,
+    "cuisines": [
+      "American",
+      "Fusion"
+    ],
+    "rating": 4,
+    "image": "https://res.cloudinary.com/mohitsingh8954/image/upload/v1775491981/imagew_nzrzwq.avif",
+    "description": "Trendy street food fusion and modern American classics. Great for casual events and office lunches.",
+    "isFeatured": false
+  },
+  {
+    "id": "7",
+    "name": "hj",
+    "location": "fkdj",
+    "pricePerPlate": "890",
+    "cuisines": [
+      "Indian",
+      "Chinese",
+      "Mughlai",
+      "Seafood"
+    ],
+    "description": "ui",
+    "rating": 4.5,
+    "image": "https://res.cloudinary.com/mohitsingh8954/image/upload/v1775491981/imagew_nzrzwq.avif",
+    "isFeatured": true
+  },
+  {
+    "id": "8",
+    "name": "Mohit Singh",
+    "location": "mumbai",
+    "pricePerPlate": 789,
+    "cuisines": [
+      "Chinese",
+      "Mughlai"
+    ],
+    "rating": 5,
+    "description": "it is best",
+    "image": "https://res.cloudinary.com/mohitsingh8954/image/upload/v1775491981/imagew_nzrzwq.avif",
+    "isFeatured": true
+  },
+  {
+    "id": "9",
+    "name": "CaterersNearme",
+    "location": "Mumbai",
+    "pricePerPlate": 500,
+    "cuisines": [
+      "Indian",
+      "Chinese"
+    ],
+    "rating": 5,
+    "description": "Best Caterers",
+    "image": "data:image/jpeg;base64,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",
+    "isFeatured": true
+  }
+]
